@@ -1,0 +1,11 @@
+﻿# Sensitive payment QR
+images/school-qr.jpg.jpeg
+
+# Local backup files
+*-backup.*
+*-before-*.*
+styles-before-*.css
+script-before-*.js
+
+# Stable baseline folder
+stable-baseline-*/
